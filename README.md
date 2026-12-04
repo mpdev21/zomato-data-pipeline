@@ -1,5 +1,5 @@
 # zomato-data-pipeline
-Food delivery - End to End Data engineering project
+Food delivery App - End to End Data engineering project
 
 
 ✅ Load 10M+ orders from S3 into Snowflake

@@ -1,0 +1,13 @@
+zomato:
+  outputs:
+    dev:
+      account: CQHKLJG-AC36052
+      database: ZOMATO
+      password: SteveNazreth20*
+      role: DBT_ROLE
+      schema: STAGING
+      threads: 8
+      type: snowflake
+      user: MANISHAPARMAR
+      warehouse: ZOMATO_WH
+  target: dev

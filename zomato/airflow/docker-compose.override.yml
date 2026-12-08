@@ -1,0 +1,7 @@
+services:
+  scheduler:
+    environment:
+      AWS_PROFILE: zomato-etl
+      AWS_CONFIG_FILE: /run/aws-etl/config
+    volumes:
+      - ${HOME}/.aws/zomato-etl-docker:/run/aws-etl:ro

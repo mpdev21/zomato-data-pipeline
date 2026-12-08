@@ -24,3 +24,17 @@ models:
     columns:
       - name: review_id
         tests: [unique, not_null]
+  - name: stg_restaurants_etl
+    description: "Staging model for Python-transformed restaurant data"
+
+    columns:
+      - name: restaurant_id
+        description: "Unique identifier for each restaurant"
+        data_tests:
+          - unique
+          - not_null
+
+      - name: city
+        description: "City where the restaurant is located"
+        data_tests:
+          - not_null
